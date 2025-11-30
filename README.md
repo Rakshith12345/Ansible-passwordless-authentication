@@ -8,6 +8,8 @@ Next ssh ubuntu@public_ip
 2) vim /etc/ssh/sshd_config
    change passwordauthentication yes
    generate one password using sudo passwd ubuntu
+   sudo systemctl restart ssh
+-------------------------------------On HOST Server
    ssh-copy-id ubuntu@<ip>
    ssh ubuntu@<ip>
 
